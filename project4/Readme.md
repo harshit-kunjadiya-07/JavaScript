@@ -139,6 +139,7 @@ This project is provided for learning and personal use. Add a license file if yo
 ![Project Image](./output/clicked.png)
 ![Project Image](./output/right.png)
 ![Project Image](./output/select.png)
+![Project Image](./output/score.png)
 ![Project Image](./output/end.png)
 
 # Project Video
