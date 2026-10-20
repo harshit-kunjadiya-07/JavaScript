@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & JS Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <section class="score">
+            <p><b> Total</b><span>:</span><strong>10</strong></p>
+            <p><b> Correct</b><span>:</span><strong class="correct">0</strong></p>
+            <p><b> Incorrect</b><span>:</span><strong class="incorrect">0</strong></p>
+        </section>
+
+        <h1 class="project-title">
+            <span class="code-icon">&lt;/&gt;</span>
+            HTML & JS Quiz Challenge
+        </h1>
+
+        <div class="timer">
+            <span>◷</span>
+            00 : <strong class="second">10</strong>
+        </div>
+    </header>
+
+    <main>
+        <section class="question">
+            <div class="qs">
+                <i>1</i>
+                <span>Question will appear here</span>
+            </div>
+
+            <div class="op">
+                <aside>
+                    <input type="radio" name="option" id="opt1" value="0">
+                    <label for="opt1">Option 1</label>
+                </aside>
+
+                <aside>
+                    <input type="radio" name="option" id="opt2" value="1">
+                    <label for="opt2">Option 2</label>
+                </aside>
+
+                <aside>
+                    <input type="radio" name="option" id="opt3" value="2">
+                    <label for="opt3">Option 3</label>
+                </aside>
+
+                <aside>
+                    <input type="radio" name="option" id="opt4" value="3">
+                    <label for="opt4">Option 4</label>
+                </aside>
+            </div>
+
+            <button class="next-btn" type="button">Next</button>
+        </section>
+    </main>
+
+    <section class="result none">
+        <h1>Quiz Completed!</h1>    
+        <p class="result-message">Great effort!</p>
+        <h2>Score: <span class="final-score">0</span> / 10</h2>
+        <p>Do you want to play again?</p>
+        <button class="yes" type="button">Play Again</button>
+        <button class="no" type="button">Exit</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

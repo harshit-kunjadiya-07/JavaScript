@@ -91,7 +91,7 @@ document.getElementById("bg").style.backgroundImage =
 
 **Built with HTML • CSS • JavaScript**
 
-## Output Images
+## Output Images   
 
 ![Project Image](./output/Document%20-%20Google%20Chrome%2004-10-2026%2010_54_57.png)
 ![Project Image](./output/Document%20-%20Google%20Chrome%2004-10-2026%2010_54_52.png)

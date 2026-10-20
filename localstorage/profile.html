@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aarav Mehta · Profile · Northwind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="side">
+            <a class="logo" href="#"><span class="logo-mark"></span>Northwind</a>
+            <nav class="nav" aria-label="Main">
+                <a href="#"><span class="ico"></span>Dashboard</a>
+                <a href="#"><span class="ico"></span>Projects</a>
+                <a href="#"><span class="ico round"></span>Team</a>
+                <a href="profile.html" aria-current="page"><span class="ico round"></span>Profile</a>
+                <a href="login.html"><span class="ico"></span>Sign out</a>
+            </nav>
+            <p class="side-foot">Northwind Labs<br>Pro plan</p>
+        </aside>
+
+        <main class="main">
+            <div class="topbar">
+                <p class="crumbs">Account / <b>Profile</b></p>
+                <a class="btn btn-ghost" href="login.html">Sign out</a>
+            </div>
+
+            <section class="hero">
+                <div class="cover"></div>
+                <div class="hero-body">
+                    <div class="avatar" aria-hidden="true">AM</div>
+                    <div class="who">
+                        <h1>Aarav Mehta</h1>
+                        <p>Senior Product Designer · Rajkot, India</p>
+                        <span class="badge">Available for new work</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="btn btn-ghost" href="#">Share profile</a>
+                        <a class="btn btn-primary" href="#t3" onclick="">Edit profile</a>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat"><b>38</b><span>Projects</span></div>
+                    <div class="stat"><b>214</b><span>Tasks closed</span></div>
+                    <div class="stat"><b>12</b><span>Teammates</span></div>
+                    <div class="stat"><b>4.9</b><span>Peer rating</span></div>
+                </div>
+            </section>
+
+            <div class="tabs">
+                <input type="radio" name="tab" id="t1" checked>
+                <input type="radio" name="tab" id="t2">
+                <input type="radio" name="tab" id="t3">
+
+                <div class="tab-list" role="tablist">
+                    <label for="t1">Overview</label>
+                    <label for="t2">Activity</label>
+                    <label for="t3">Settings</label>
+                </div>
+
+                <div class="panels">
+                    <!-- Overview -->
+                    <section class="panel" id="p1">
+                        <div class="grid">
+                            <div>
+                                <div class="box">
+                                    <h3>About</h3>
+                                    <p class="hint">Written by Aarav</p>
+                                    <p>Product designer focused on tools for teams. I turn messy workflows into simple,
+                                        readable interfaces, and I work closely with engineers from the first sketch to
+                                        launch.</p>
+                                </div>
+                                <div class="box">
+                                    <h3>Skills</h3>
+                                    <p class="hint">Most used across projects</p>
+                                    <div class="skills">
+                                        <span>Interface design</span><span>Design systems</span><span>Prototyping</span>
+                                        <span>User research</span><span>HTML &amp; CSS</span><span>Accessibility</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box">
+                                <h3>Details</h3>
+                                <p class="hint">Visible to your team</p>
+                                <dl class="dl">
+                                    <div>
+                                        <dt>Email</dt>
+                                        <dd>aarav@northwind.io</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Phone</dt>
+                                        <dd>+91 98765 43210</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Team</dt>
+                                        <dd>Product Design</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Timezone</dt>
+                                        <dd>IST (UTC+5:30)</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Joined</dt>
+                                        <dd>March 2023</dd>
+                                    </div>
+                                </dl>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Activity -->
+                    <section class="panel" id="p2">
+                        <div class="box">
+                            <h3>Recent activity</h3>
+                            <p class="hint">The last few things you worked on</p>
+                            <ul class="tl">
+                                <li>Completed “Checkout flow redesign”<small>Today, 10:42</small></li>
+                                <li>Commented on “Q4 launch plan”<small>Yesterday, 17:05</small></li>
+                                <li>Added 3 members to Brand refresh<small>Mon, 14:20</small></li>
+                                <li>Published design system v2.4<small>Last week</small></li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <!-- Settings -->
+                    <section class="panel" id="p3">
+                        <div class="grid">
+                            <form class="box" action="#" method="post">
+                                <h3>Personal information</h3>
+                                <p class="hint">Update how you appear to your team.</p>
+                                <div class="two">
+                                    <div class="field"><input id="fn" name="first" placeholder=" " value="Aarav"><label
+                                            for="fn">First name</label></div>
+                                    <div class="field"><input id="ln" name="last" placeholder=" " value="Mehta"><label
+                                            for="ln">Last name</label></div>
+                                </div>
+                                <div class="field"><input id="em" type="email" name="email" placeholder=" "
+                                        value="aarav@northwind.io"><label for="em">Email</label></div>
+                                <div class="field"><input id="rl" name="role" placeholder=" "
+                                        value="Senior Product Designer"><label for="rl">Job title</label></div>
+                                <div class="field"><textarea id="bio" name="bio"
+                                        placeholder=" ">Product designer focused on tools for teams.</textarea><label
+                                        for="bio">Bio</label></div>
+                                <div class="save">
+                                    <button class="btn btn-ghost" type="reset">Cancel</button>
+                                    <button class="btn btn-primary" type="submit">Save changes</button>
+                                </div>
+                            </form>
+
+                            <div class="box">
+                                <h3>Notifications</h3>
+                                <p class="hint">Choose what reaches your inbox.</p>
+                                <div class="toggle">
+                                    <div>Task assignments<small>When someone assigns you work</small></div><span
+                                        class="switch-ui"><input type="checkbox" checked
+                                            aria-label="Task assignments"><i></i></span>
+                                </div>
+                                <div class="toggle">
+                                    <div>Mentions<small>When you are tagged in a comment</small></div><span
+                                        class="switch-ui"><input type="checkbox" checked
+                                            aria-label="Mentions"><i></i></span>
+                                </div>
+                                <div class="toggle">
+                                    <div>Weekly summary<small>Every Monday morning</small></div><span
+                                        class="switch-ui"><input type="checkbox"
+                                            aria-label="Weekly summary"><i></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+    <script>
+        document.querySelector("h1").innerHTML = localStorage.getItem("username");
+        document.querySelector(".avatar").innerHTML = localStorage.getItem("username")[0];
+
+        document.querySelector("#signout").onclick = () => {
+            localStorage.removeItem("username");
+            localStorage.removeItem("password");
+        }
+    </script>   
+
+
+</body>
+
+</html>
