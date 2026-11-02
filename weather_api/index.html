@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous">
+</head>
+
+<body>
+
+    <div class="weather-app">
+        <div class="container">
+            <h3 class="brand">Weather App</h3>
+            <div class="flexer">
+                <div class="city-time">
+                    <h1 class="temp">
+                        <span>30</span>°C
+                    </h1>
+                    <h1 class="name">Ahmedabad</h1>
+                    <span class="time">10:30 AM</span>
+                    <span class="date">Wednesday, 28 October 2026</span>
+                </div>
+                <div class="weather">
+                    <img src="" class="icon" alt="Weather Icon" width="50" height="50">
+                    <p class="condition">Sunny</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <form id="locationInput">
+                <input type="text" class="search" placeholder="Enter city name">
+                <button type="submit" class="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </form>
+            <h3>Popular Cities</h3>
+            <ul class="cities">
+                <li class="city">Ahmedabad</li>
+                <li class="city">Gandhinagar</li>
+                <li class="city">Surat</li>
+                <li class="city">Rajkot</li>
+            </ul>
+            <h3>Weather Details</h3>
+
+            <ul class="details">
+                <li>
+                    <span>Cloud</span>
+                    <span class="cloud">--%</span>
+                </li>
+                <li>
+                    <span>Humidity</span>
+                    <span class="humidity">--%</span>
+                </li>
+                <li>
+                    <span>Wind</span>
+                    <span class="wind">-- km/h</span>
+                </li>
+            </ul>
+            <p>My Weather Project</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    background: #101820;
+}
+
+.weather-app {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    background: linear-gradient(120deg, #101820, #543d35, #b47746);
+    background-size: cover;
+    background-position: center;
+    transition: 0.5s;
+}
+
+.container {
+    width: 60%;
+    min-height: 100vh;
+    padding: 45px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.18);
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.main-weather {
+    margin-top: auto;
+    margin-bottom: 25px;
+}
+
+.temp {
+    font-size: 110px;
+    font-weight: 300;
+    letter-spacing: -4px;
+    /* margin-bottom: 5px; */
+}
+
+.flexer {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.name {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.city-time {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.city-time p {
+    font-size: 13px;
+    color: #e0e0e0;
+}
+
+.weather {
+    text-align: center;
+    margin-top: 5px;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.condition {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.panel {
+    width: 40%;
+    min-height: 100vh;
+    padding: 45px 32px 25px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#locationInput {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.search {
+    width: 100%;
+    padding: 15px 5px;
+    font-size: 16px;
+    color: white;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+    outline: none;
+    transition: 0.3s;
+}
+
+.search::placeholder {
+    color: #e0e0e0;
+}
+
+.search:focus {
+    border-bottom: 2px solid #ffc078;
+}
+
+.submit {
+    min-width: 55px;
+    height: 50px;
+    color: white;
+    background: #a95728a1;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: scale(1.04);
+}
+
+.panel h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.cities {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.city {
+    padding: 14px 10px;
+    margin: 3px 0;
+    border-radius: 7px;
+    color: #f0f0f0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.city:hover {
+    padding-left: 20px;
+    color: #ffc078;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    margin: 5px 0 30px;
+}
+
+.panel h3+.details {
+    margin-top: 10px;
+}
+
+.details {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.details li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5px;
+    margin-bottom: 8px;
+    color: #eeeeee;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.details li span:last-child {
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: auto;
+    padding-top: 35px;
+    text-align: center;
+    color: #eeeeee;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .container {
+        padding: 35px 25px;
+    }
+
+    .panel {
+        padding: 35px 22px 25px;
+    }
+
+    .temp {
+        font-size: 80px;
+    }
+
+    .name {
+        font-size: 28px;
+    }
+
+    .flexer {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 650px) {
+    .weather-app {
+        flex-direction: column;
+    }
+
+    .container {
+        width: 100%;
+        min-height: 55vh;
+        padding: 25px;
+    }
+
+    .panel {
+        width: 100%;
+        min-height: 600px;
+        padding: 25px;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .temp {
+        font-size: 70px;
+    }
+
+    .name {
+        font-size: 27px;
+    }
+
+    .flexer {
+        gap: 20px;
+    }
+}

@@ -186,11 +186,11 @@ function showResult() {
     const message = result.querySelector(".result-message");
 
     if (correct >= 8) {
-        message.textContent = "Excellent work! 🎉";
+        message.textContent = "Excellent work! ";
     } else if (correct >= 5) {
-        message.textContent = "Good job! Keep learning! 🌟";
+        message.textContent = "Good job! Keep learning! ";
     } else {
-        message.textContent = "Keep practising. You can do better! 💪";
+        message.textContent = "Keep practising. You can do better!  ";
     }
 }
 
