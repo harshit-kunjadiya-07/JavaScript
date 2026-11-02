@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 # ⚡ JavaScript
 
 > **A simple and powerful language for web development.**
@@ -247,6 +245,3 @@ React / Node.js
 ### ⚡ Learn • Practice • Build • Improve
 
 **JavaScript makes the web interactive.**
-
-</div>
->>>>>>> bf79e3b3679a4e1f832b87a9bde4c44cacd2cc13
