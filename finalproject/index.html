@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Task Manager</h1>
+            <p>Organize your work. Manage your time. Achieve your goals.</p>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">01</span>
+                <div>
+                    <h2 id="heading">Add New Task</h2>
+                    <p>Create and manage your tasks</p>
+                </div>
+            </div>
+
+            <form id="taskForm">
+
+                <label for="title">Task Title</label>
+                <input type="text" id="title" placeholder="Enter task title" required>
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Write your task description"></textarea>
+
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate" required>
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+
+                <button type="submit" id="submitBtn">+ Add Task</button>
+
+            </form>
+        </section>
+
+        <section class="tasks-section">
+
+            <div class="section-heading">
+                <span class="number">02</span>
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>View and manage your task list</p>
+                </div>
+            </div>
+
+            <div class="search-filter">
+                <input type="text" id="search" placeholder="Search tasks...">
+
+                <select id="filter">
+                    <option value="all">All Priority</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Task Manager | Stay Focused & Be Productive</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
